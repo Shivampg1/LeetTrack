@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", function() {
     // Get all the level elements
     const easyLevel = document.getElementById("easy-level");
     const mediumLevel = document.getElementById("medium-level");
-    const hardLevel = document.getElementById("hard-level");
+    const hardLevel = document.getElementById("hard-level"); 
 
     function validateUsername(username) {
       console.log("Validating username:", username);
